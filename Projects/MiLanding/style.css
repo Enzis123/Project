@@ -144,7 +144,6 @@ section{
     flex-direction: column;
     gap: 2vh;
 }
-
 .info_section h2{
     font-size: 2.5vw;
     color: #00ff88;
@@ -265,9 +264,6 @@ footer{
         align-items: center;
     }
 
-    .visual{
-        display: none;
-    }
 
     .grid{
         grid-template-columns: 1fr;
@@ -384,11 +380,14 @@ footer{
     }
 
     .featured_text h3{
-        font-size: 5vw;
+        font-size: 12vw;
+        margin-top: 1vh;
+        margin-bottom: 1vh;
     }
 
     .featured_media iframe,
     .img_container{
+        margin-top: 2vh;
         height: 200px;
         width: 100%;
     }
